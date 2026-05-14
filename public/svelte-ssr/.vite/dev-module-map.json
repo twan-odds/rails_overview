@@ -1,0 +1,34 @@
+{
+  "assets/JavascriptImport-DWn6cBG5.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/JavascriptImport.svelte"
+  ],
+  "assets/JpgImport-Cjfu9DBf.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/JpgImport.svelte"
+  ],
+  "assets/NestedComponent-Ckq31lJK.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte"
+  ],
+  "assets/ParentWithChild-QC35rSBf.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/ParentWithChild.svelte"
+  ],
+  "assets/PngImport-CDUsIBh4.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/england.png",
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/PngImport.svelte"
+  ],
+  "assets/ReceiveFromChannel-BnfP5k1b.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/ReceiveFromChannel.svelte"
+  ],
+  "assets/SvelteOnRailsHelloWorld-B3jlpnrr.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/SvelteOnRailsHelloWorld.svelte"
+  ],
+  "assets/SvgRawImport-_z3G76qo.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/face-smile-wink.svg?raw",
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/SvgRawImport.svelte"
+  ],
+  "assets/nestedJavascript-DVWrI90W.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/nestedJavascript.js"
+  ],
+  "assets/switzerland-CHGI8rAv.js": [
+    "/Users/taawunmw/Desktop/ODDS/ToyotaNont/rails_overview/app/javascript/javascript/svelte_on_rails_showcase/switzerland.jpg"
+  ]
+}

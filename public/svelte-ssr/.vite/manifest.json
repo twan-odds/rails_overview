@@ -1,0 +1,110 @@
+{
+  "_nestedJavascript-DVWrI90W.js": {
+    "file": "assets/nestedJavascript-DVWrI90W.js",
+    "name": "nestedJavascript"
+  },
+  "_server-B66HaswT.js": {
+    "file": "assets/server-B66HaswT.js",
+    "name": "server"
+  },
+  "_switzerland-CHGI8rAv.js": {
+    "file": "assets/switzerland-CHGI8rAv.js",
+    "name": "switzerland",
+    "assets": [
+      "assets/switzerland-C8rrUl4o.jpg"
+    ]
+  },
+  "app/javascript/javascript/svelte_on_rails_showcase/JavascriptImport.svelte": {
+    "file": "assets/JavascriptImport-DWn6cBG5.js",
+    "name": "JavascriptImport",
+    "src": "app/javascript/javascript/svelte_on_rails_showcase/JavascriptImport.svelte",
+    "isEntry": true,
+    "imports": [
+      "_nestedJavascript-DVWrI90W.js",
+      "_server-B66HaswT.js"
+    ]
+  },
+  "app/javascript/javascript/svelte_on_rails_showcase/JpgImport.svelte": {
+    "file": "assets/JpgImport-Cjfu9DBf.js",
+    "name": "JpgImport",
+    "src": "app/javascript/javascript/svelte_on_rails_showcase/JpgImport.svelte",
+    "isEntry": true,
+    "imports": [
+      "_switzerland-CHGI8rAv.js",
+      "_server-B66HaswT.js"
+    ]
+  },
+  "app/javascript/javascript/svelte_on_rails_showcase/ParentWithChild.svelte": {
+    "file": "assets/ParentWithChild-QC35rSBf.js",
+    "name": "ParentWithChild",
+    "src": "app/javascript/javascript/svelte_on_rails_showcase/ParentWithChild.svelte",
+    "isEntry": true,
+    "imports": [
+      "app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte",
+      "_server-B66HaswT.js"
+    ]
+  },
+  "app/javascript/javascript/svelte_on_rails_showcase/PngImport.svelte": {
+    "file": "assets/PngImport-CDUsIBh4.js",
+    "name": "PngImport",
+    "src": "app/javascript/javascript/svelte_on_rails_showcase/PngImport.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server-B66HaswT.js"
+    ],
+    "assets": [
+      "assets/england-DG4yJfnA.png"
+    ]
+  },
+  "app/javascript/javascript/svelte_on_rails_showcase/ReceiveFromChannel.svelte": {
+    "file": "assets/ReceiveFromChannel-BnfP5k1b.js",
+    "name": "ReceiveFromChannel",
+    "src": "app/javascript/javascript/svelte_on_rails_showcase/ReceiveFromChannel.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server-B66HaswT.js"
+    ],
+    "dynamicImports": [
+      "app/javascript/javascript/svelte_on_rails_showcase/JavascriptImport.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/JpgImport.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/ParentWithChild.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/PngImport.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/ReceiveFromChannel.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/SvelteOnRailsHelloWorld.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/SvgRawImport.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte"
+    ]
+  },
+  "app/javascript/javascript/svelte_on_rails_showcase/SvelteOnRailsHelloWorld.svelte": {
+    "file": "assets/SvelteOnRailsHelloWorld-B3jlpnrr.js",
+    "name": "SvelteOnRailsHelloWorld",
+    "src": "app/javascript/javascript/svelte_on_rails_showcase/SvelteOnRailsHelloWorld.svelte",
+    "isEntry": true,
+    "imports": [
+      "_nestedJavascript-DVWrI90W.js",
+      "app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte",
+      "app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte",
+      "_switzerland-CHGI8rAv.js",
+      "_server-B66HaswT.js"
+    ]
+  },
+  "app/javascript/javascript/svelte_on_rails_showcase/SvgRawImport.svelte": {
+    "file": "assets/SvgRawImport-_z3G76qo.js",
+    "name": "SvgRawImport",
+    "src": "app/javascript/javascript/svelte_on_rails_showcase/SvgRawImport.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server-B66HaswT.js"
+    ]
+  },
+  "app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte": {
+    "file": "assets/NestedComponent-Ckq31lJK.js",
+    "name": "NestedComponent",
+    "src": "app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server-B66HaswT.js"
+    ]
+  }
+}

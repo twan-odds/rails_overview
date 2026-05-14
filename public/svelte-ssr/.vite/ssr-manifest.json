@@ -1,0 +1,159 @@
+{
+  "app/javascript/javascript/svelte_on_rails_showcase/JavascriptImport.svelte": [],
+  "app/javascript/javascript/svelte_on_rails_showcase/JpgImport.svelte": [],
+  "app/javascript/javascript/svelte_on_rails_showcase/ParentWithChild.svelte": [],
+  "app/javascript/javascript/svelte_on_rails_showcase/PngImport.svelte": [
+    "/assets/england-DG4yJfnA.png"
+  ],
+  "app/javascript/javascript/svelte_on_rails_showcase/ReceiveFromChannel.svelte": [],
+  "app/javascript/javascript/svelte_on_rails_showcase/SvelteOnRailsHelloWorld.svelte": [],
+  "app/javascript/javascript/svelte_on_rails_showcase/SvgRawImport.svelte": [],
+  "app/javascript/javascript/svelte_on_rails_showcase/england.png": [
+    "/assets/england-DG4yJfnA.png"
+  ],
+  "app/javascript/javascript/svelte_on_rails_showcase/face-smile-wink.svg?raw": [],
+  "app/javascript/javascript/svelte_on_rails_showcase/nestedJavascript.js": [
+    "/assets/nestedJavascript-DVWrI90W.js"
+  ],
+  "app/javascript/javascript/svelte_on_rails_showcase/sub/NestedComponent.svelte": [],
+  "app/javascript/javascript/svelte_on_rails_showcase/switzerland.jpg": [
+    "/assets/switzerland-CHGI8rAv.js",
+    "/assets/switzerland-C8rrUl4o.jpg"
+  ],
+  "node_modules/@csedl/svelte-on-rails/index.js": [],
+  "node_modules/@csedl/svelte-on-rails/src/config.js": [],
+  "node_modules/@csedl/svelte-on-rails/src/hydrate-build/initializeSvelteComponent.js": [],
+  "node_modules/@csedl/svelte-on-rails/src/hydrate-build/svelte-on-rails-controller.js": [],
+  "node_modules/@csedl/svelte-on-rails/src/logger.js": [],
+  "node_modules/@csedl/svelte-on-rails/src/streams/dispatch-event.js": [],
+  "node_modules/@csedl/svelte-on-rails/src/streams/turbo-stream-controller.js": [],
+  "node_modules/@csedl/svelte-on-rails/src/utils.js": [],
+  "node_modules/svelte/src/escaping.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/html-tree-validation.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/index-server.js": [],
+  "node_modules/svelte/src/internal/client/constants.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/context.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dev/debug.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dev/equality.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dev/tracing.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dom/blocks/boundary.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dom/elements/bindings/shared.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dom/elements/misc.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dom/hydration.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dom/operations.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/dom/task.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/error-handling.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/legacy.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/proxy.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/reactivity/async.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/reactivity/batch.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/reactivity/deriveds.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/reactivity/effects.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/reactivity/sources.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/reactivity/status.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/reactivity/store.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/reactivity/utils.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/client/runtime.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/server/abort-signal.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/server/blocks/html.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/server/dev.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/server/errors.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/server/hydratable.js": [],
+  "node_modules/svelte/src/internal/server/hydration.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/server/index.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/server/render-context.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/server/renderer.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/shared/attributes.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/shared/clone.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/shared/dev.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/shared/utils.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/internal/shared/validate.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/reactivity/create-subscriber.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/store/shared/index.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/store/utils.js": [
+    "/assets/server-B66HaswT.js"
+  ],
+  "node_modules/svelte/src/utils.js": [
+    "/assets/server-B66HaswT.js"
+  ]
+}

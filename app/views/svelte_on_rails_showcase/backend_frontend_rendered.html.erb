@@ -1,0 +1,37 @@
+<%= render 'styles' %>
+<style>
+    .svelte-component {
+        border: 1px solid lightgray;
+        padding: 10px;
+        margin: 10px;
+        width: 100px;
+        display: inline-block;
+    }
+</style>
+
+<%= render 'nav' %>
+
+
+<h1>Server-Side / Client side rendering test</h1>
+<p>Server side rendered and Client side rendered components must look similar.</p>
+<p>Otherwise SSR or client side rendering would not work as expected.</p>
+<hr>
+
+<% components = ['SvgRawImport', 'JpgImport', 'PngImport', 'JavascriptImport', 'ParentWithChild'] %>
+
+<h3>ONLY Server side rendered</h3>
+<p>Theese Elements will arrive stable like you know it on a classical backend rendered rails app.</p>
+<div class="ssr-only">
+  <% components.each do |component| %>
+    <%= svelte("svelte_on_rails_showcase/#{component}", {title: component}, options: {ssr: true, hydrate: false}) %>
+  <% end %>
+</div>
+
+<hr>
+<h3>ONLY Client side rendered</h3>
+<p>Here you may see a unpleasant «blink» on the initial request or by clicking the reload button on the browser.</p>
+<div class="client-only">
+  <% components.each do |component| %>
+    <%= svelte("svelte_on_rails_showcase/#{component}", {title: component}, options: {ssr: false, hydrate: true}) %>
+  <% end %>
+</div>

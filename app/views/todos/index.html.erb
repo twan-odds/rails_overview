@@ -1,0 +1,27 @@
+<div class="max-w-xl mx-auto">
+  <h1 class="text-3xl font-bold text-gray-800 mb-6">Todo List</h1>
+
+  <%# Turbo Frame: form submits replace only this frame %>
+  <%= turbo_frame_tag "todo_form" do %>
+    <%= render "form", todo: @todo %>
+  <% end %>
+
+  <%# Filter tabs — each link swaps the #todos frame only %>
+  <div class="flex gap-2 mb-4">
+    <%= link_to "All",       todos_path,                     data: { turbo_frame: "todos" },
+        class: "px-3 py-1 rounded-full text-sm bg-gray-200 hover:bg-gray-300" %>
+    <%= link_to "Pending",   todos_path(filter: "pending"),  data: { turbo_frame: "todos" },
+        class: "px-3 py-1 rounded-full text-sm bg-yellow-100 hover:bg-yellow-200" %>
+    <%= link_to "Completed", todos_path(filter: "completed"), data: { turbo_frame: "todos" },
+        class: "px-3 py-1 rounded-full text-sm bg-green-100 hover:bg-green-200" %>
+  </div>
+
+  <%# Turbo Frame: only this list refreshes when filter changes %>
+  <%= turbo_frame_tag "todos", class: "flex flex-col gap-2" do %>
+    <%= render @todos %>
+  <% end %>
+</div>
+
+<div class="greeting-card">
+  <h1>Hello {todos}, from Vite!</h1>
+</div>

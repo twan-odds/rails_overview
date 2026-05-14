@@ -1,0 +1,26 @@
+<%= render 'styles' %>
+<style>
+    .svelte-component {
+        border: 1px solid lightgray;
+        padding: 10px;
+        margin: 10px;
+        width: 100px;
+        display: inline-block;
+    }
+</style>
+
+<%= render 'nav' %>
+
+
+<h1>ssr: :auto (default)</h1>
+
+
+<% components = ['SvgRawImport', 'JpgImport', 'PngImport', 'JavascriptImport', 'ParentWithChild'] %>
+
+<h3>Rendered server side only on initial request, then, on subsequent requests, rendered client side:</h3>
+<div class="ssr-auto">
+  <% components.each do |component| %>
+    <%= svelte("svelte_on_rails_showcase/#{component}", { title: component }) %>
+  <% end %>
+</div>
+

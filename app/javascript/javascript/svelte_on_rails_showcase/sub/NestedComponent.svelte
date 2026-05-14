@@ -1,0 +1,1 @@
+<p class="nested-component">Nested Svelte Component</p>

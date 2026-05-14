@@ -1,0 +1,13 @@
+// inserted by svelte-on-rails
+// for fixing typescript errors within vite-ssr.config.ts
+
+{
+  "compilerOptions": {
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "moduleResolution": "bundler"
+  },
+  "include": [
+    "vite-ssr.config.ts",
+    ]
+}

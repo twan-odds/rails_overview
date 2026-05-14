@@ -1,0 +1,85 @@
+vite_source_dir: app/javascript
+# similar to config/vite.json sourceCodeDir
+# the directory which is the root for vite assets
+# if not given, it looks for the sourceCodeDir in config/vite.json
+
+components_subdir: javascript
+# primary root – supports relative/current-dir first lookup when inside app/views like known from render partials within html.erb
+# relative to javascript_root
+
+extra_component_paths:
+  #- app/views
+  # extra search paths (no special relative behavior)
+
+default_components_root: components_subdir
+# options: components_subdir or one of the extra_component_paths
+
+aliases:
+  #'@frontend': app/frontend/javascript
+  #'@views': app/views
+
+use_ssr_server: true
+# For performance reasons, it is recommended to use it.
+# Find more info on the docs.
+
+# redis_cache_store:
+#   url: 'redis://localhost:6379/2'
+#   expires_in: 90.minutes (=> default / fallback: 1 hour)
+#   namespace: 'my-app-svelte-on-rails'
+
+use_caching: false
+# this is the default for the #svelte view-helper.
+# When set to true, the redis gem is required.
+
+ssr: :auto
+# options: true, false, :auto
+# :auto: render server side if request is initial request (works only with turbo, because it checks for the X-Turbo-Request-ID header)
+# when not server-side rendered the components must be built as custom elements, see node-package @csedl/svelte-on-rails
+
+skip_ssr_header: 'X-Turbo-Request-ID'
+# when ssr: :auto =>
+# Skip SSR when this request header is present and non-empty (Turbo / prefetch / XHR requests)
+
+debug: true
+# provides deeper logging with timestamps for performance improvements
+
+turbo_stream:
+  # this part you need when you want to be able to trigger javascript actions on svelte-components from the backend
+  target_html_id: 'svelte-on-rails-stream-actions-box'
+  # html-id of any element that must exist for being able to receive actions (turbo streams can only work this way)
+  channel: 'public'
+
+
+to_svelte_props:
+  translations:
+    helpers:
+      submit:
+        - create
+        - update
+        - submit
+# Theese keys must match with the keys in config/locales.
+# If set, the key _translations will be added by the to_svelte helper to the props
+
+global_props:
+  translations:
+    any:
+      - translations
+# Theese keys must match with the keys in config/locales.
+# If set, the key _translations will be added by the svelte view helper to the props of any component
+
+
+action_cable:
+  # if you want to use it
+  channel: "svelte_on_rails_channel"
+
+development:
+  watch_changes: true
+  # Check on every request if any file within the svelte components folder have changed, for recompiling
+  # Case sensitive path checking, even the file system is case insensitive
+  # Make sure this ist set to tue for development and test, but not for production
+
+test:
+  watch_changes: true
+  cache_expiration_hours: 15
+
+production:

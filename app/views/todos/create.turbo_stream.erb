@@ -1,0 +1,4 @@
+<%= turbo_stream.prepend "todos", partial: "todos/todo", locals: { todo: @todo } %>
+<%= turbo_stream.replace "todo_form" do %>
+  <%= render "form", todo: Todo.new %>
+<% end %>

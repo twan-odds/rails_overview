@@ -1,0 +1,13 @@
+<div class="nav">
+  <%= link_to 'Hello World', '/svelte_on_rails_showcase' %>
+  |
+  <%= link_to 'Backend/Frontend Test', '/svelte_on_rails_showcase/backend_frontend_rendered' %>
+  |
+  <%= link_to 'SSR-Auto rendered (default)', '/svelte_on_rails_showcase/ssr_auto_rendered' %>
+  |
+  <%= link_to 'Turbo Streams', '/svelte_on_rails_showcase/web_socket' %>
+</div>
+
+<% turbo_id = request.headers['X-Turbo-Request-ID'] %>
+<p class="<%= (turbo_id.present? ? 'turbo-request' : 'initial-request') %>"><%= (turbo_id.blank? ? 'This is a initial request' : "Turbo-Request-ID: #{turbo_id}") %></p>
+<p>Rails.environment: <%= Rails.env %></p>

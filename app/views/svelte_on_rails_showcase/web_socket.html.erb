@@ -1,0 +1,12 @@
+<%= turbo_stream_from 'public' %>
+
+<%= render 'styles' %>
+
+
+<%= render 'nav' %>
+
+
+<%= svelte "svelte_on_rails_showcase/ReceiveFromChannel" %>
+
+<%= content_tag :div, id: 'svelte-on-rails-stream-actions-box' do %>
+<% end %>

@@ -1,0 +1,29 @@
+<div id="todo_<%= todo.id %>"
+     class="flex items-center gap-3 px-4 py-3 bg-white border border-gray-200 rounded-lg shadow-sm"
+     data-controller="todo-item">
+
+  <%# Checkbox auto-submits via Stimulus toggle() %>
+  <%= form_with model: todo, method: :patch do |f| %>
+    <%= f.check_box :completed, checked: todo.completed,
+        class: "w-4 h-4 accent-indigo-500 cursor-pointer",
+        data: { action: "change->todo-item#toggle" } %>
+  <% end %>
+
+  <%# Turbo Frame: clicking Edit swaps only this region to an inline form %>
+  <%= turbo_frame_tag "todo_title_#{todo.id}", class: "flex-1 flex items-center gap-2" do %>
+    <span class="<%= todo.completed ? 'line-through text-gray-400' : 'text-gray-800' %> text-sm">
+      <%= todo.title %>
+    </span>
+    <%= link_to "Edit", edit_todo_path(todo),
+        class: "text-xs text-indigo-400 hover:text-indigo-600",
+        data: { action: "click->todo-item#saveFrame" } %>
+  <% end %>
+
+  <span class="text-xs <%= todo.completed ? 'text-green-500' : 'text-yellow-500' %>">
+    <%= todo.completed ? "✅ done" : "⏳ pending" %>
+  </span>
+
+  <%= button_to "✕", todo_path(todo), method: :delete,
+      class: "text-gray-300 hover:text-red-400 hover:bg-red-50 text-sm px-2 py-1 rounded cursor-pointer",
+      data: { turbo_confirm: "Sure?" } %>
+</div>
