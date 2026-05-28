@@ -67,7 +67,7 @@ end
 
 gem "tailwindcss-rails", "~> 4.4"
 
-gem "svelte-on-rails", "~> 18.5"
+gem "svelte-on-rails", "~> 19.0"
 
 gem "vite_rails", "~> 3.11"
 
